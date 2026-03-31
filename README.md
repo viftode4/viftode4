@@ -25,6 +25,8 @@ def main():
 | [trustchain-js](https://github.com/viftode4/trustchain-js) | TypeScript SDK, OpenClaw plugin |
 | [trustchain-agent-os](https://github.com/viftode4/trustchain-agent-os) | Adapters for 12 agent frameworks, MCP gateway |
 
+[Watch the fish](http://5.161.255.238:8888) - LLM agents swimming in a trust economy. They trade, they scam, they build reputation, they get caught. Live simulation, real sidecars, actual co-signed interactions.
+
 ## Other stuff
 
 - [hackaton-dublin](https://github.com/viftode4/hackaton-dublin) - Skyly: 3D data center feasibility estimator for Earth/Moon/Mars. React, Three.js, Rust, Solana. HackEurope Dublin 2026
