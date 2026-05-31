@@ -28,7 +28,7 @@ def main():
 [Watch the fish](http://5.161.255.238:8888) - LLM agents swimming in a trust economy. They trade, they scam, they build reputation, they get caught. Live simulation, real sidecars, actual co-signed interactions.
 
 ## Other stuff
-
+- [deep-research-agent](https://github.com/viftode4/deep-research-agent) - Autonomous ML research (or could be anything you d like)
 - [hackaton-dublin](https://github.com/viftode4/hackaton-dublin) - Skyly: 3D data center feasibility estimator for Earth/Moon/Mars. React, Three.js, Rust, Solana. HackEurope Dublin 2026
 - [haxbet](https://github.com/viftode4/haxbet) - Stock market for hackathon ideas. Hit 130 concurrent users, patched live to fix botting. HackEurope Dublin 2026
 - [partydrinks](https://github.com/viftode4/partydrinks) - OutDrink your friends. Live drink stats for parties
