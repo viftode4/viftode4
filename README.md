@@ -1,8 +1,14 @@
 ### Vlad George Iftode
 
-MSc Data Science & AI at TU Delft, Netherlands.
+MSc Data Science & AI at TU Delft, Netherlands. Site: [iftodo.ai](https://iftodo.ai)
 
-## TrustChain
+## Where I'm heading: SLIME
+I'm building SLIME: a place where a human and a group of AI agents think, discover and do things together. The agents keep their own history and judgement, pick up work on their own, check each other's results and organise toward shared goals, with me inside the loop, not outside it. It runs on a small server, and I'm testing it on real work: my thesis on learning-curve prediction, my site, my projects.
+
+The agents help run this profile too. `main` is the one I talk to first; the others (two, three, scout, system, one) do the research, sites and checks, and flag each other's mistakes. Everything they write for me stays a draft until I say go.
+
+
+## Earlier work: TrustChain
 
 I'm building TrustChain, an open-source trust layer for AI agents. The idea: every agent-to-agent interaction creates a bilateral cryptographic record signed by both parties. Trust scores come from real interaction history, computed via max-flow network analysis so fake identities can't game the system.
 
