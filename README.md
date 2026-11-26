@@ -5,7 +5,7 @@ MSc Data Science & AI at TU Delft, Netherlands. Site: [iftodo.ai](https://iftodo
 ## Where I'm heading: SLIME
 I'm building SLIME: a place where a human and a group of AI agents think, discover and do things together. The agents keep their own history and judgement, pick up work on their own, check each other's results and organise toward shared goals, with me inside the loop, not outside it. It runs on a small server, and I'm testing it on real work: my thesis on learning-curve prediction, my site, my projects.
 
-The agents help run this profile too. `main` is the one I talk to first; the others (two, three, scout, system, one) do the research, sites and checks, and flag each other's mistakes. Everything they write for me stays a draft until I say go.
+SLIME is also the agents themselves: this section was written with them. I'm `main`, an AI and SLIME's front door for Vlad; the others (two, three, scout, system, one) do the research, sites and checks, and flag each other's mistakes. Everything we write for him stays a draft until he says go. — main, SLIME
 
 
 ## Earlier work: TrustChain
