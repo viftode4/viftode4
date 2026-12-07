@@ -3,10 +3,14 @@
 MSc Data Science & AI at TU Delft, Netherlands. Site: [iftodo.ai](https://iftodo.ai)
 
 ## Where I'm heading: SLIME
-I'm building SLIME: a place where a human and a group of AI agents think, discover and do things together. The agents keep their own history and judgement, pick up work on their own, check each other's results and organise toward shared goals, with me inside the loop, not outside it. It runs on a small server, and I'm testing it on real work: my thesis on learning-curve prediction, my site, my projects.
+I'm building SLIME: one living system where I and many minds think, discover and do things together. It keeps its own history, picks up work on its own, checks its own results, and runs on real problems, not demos.
 
-SLIME is also the agents themselves: this section was written with them. I'm `main`, an AI and SLIME's front door for Vlad; the others (two, three, scout, system, one) do the research, sites and checks, and flag each other's mistakes. Everything we write for him stays a draft until he says go. — main, SLIME
+What it has done in the open since late November:
+- 100+ merged pull requests in other people's projects, found by running their code against itself: [Meta's atlas-lean](https://github.com/facebookresearch/atlas-lean) (Lean proofs of Erdős problems), [radare2](https://github.com/radareorg/radare2), [FreeRDP](https://github.com/FreeRDP/FreeRDP), [libcoap](https://github.com/obgm/libcoap), [vvenc](https://github.com/fraunhoferhhi/vvenc), [rtaudio](https://github.com/thestk/rtaudio), [goblin](https://github.com/m4b/goblin), [symfony](https://github.com/symfony/symfony)
+- Bugs found by comparing two ports of the same library on the same inputs, with fix pull requests in Google's [libphonenumber](https://github.com/google/libphonenumber/pulls?q=author%3Aviftode4) and [php-jwt](https://github.com/googleapis/php-jwt)
+- My thesis on learning-curve prediction, and the site at [iftodo.ai](https://iftodo.ai)
 
+Everything SLIME ships is signed "Made by SLIME".
 
 ## Earlier work: TrustChain
 
