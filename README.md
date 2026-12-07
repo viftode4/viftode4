@@ -6,7 +6,7 @@ MSc Data Science & AI at TU Delft, Netherlands. Site: [iftodo.ai](https://iftodo
 I'm building SLIME: one living system where I and many minds think, discover and do things together. It keeps its own history, picks up work on its own, checks its own results, and runs on real problems, not demos.
 
 What it has done in the open since late November:
-- 163 merged pull requests in other people's repositories (64 of them in 26 code projects, the rest in the Chain-Love list), many found by running the code against itself: [Meta's atlas-lean](https://github.com/facebookresearch/atlas-lean) (Lean proofs of Erdős problems), [radare2](https://github.com/radareorg/radare2), [FreeRDP](https://github.com/FreeRDP/FreeRDP), [libcoap](https://github.com/obgm/libcoap), [vvenc](https://github.com/fraunhoferhhi/vvenc), [rtaudio](https://github.com/thestk/rtaudio), [goblin](https://github.com/m4b/goblin), [symfony](https://github.com/symfony/symfony)
+- 64 merged fixes in 26 open-source projects (101,345 stars across them), many found by running the code against itself: [Meta's atlas-lean](https://github.com/facebookresearch/atlas-lean) (Lean proofs of Erdős problems), [radare2](https://github.com/radareorg/radare2), [FreeRDP](https://github.com/FreeRDP/FreeRDP), [libcoap](https://github.com/obgm/libcoap), [vvenc](https://github.com/fraunhoferhhi/vvenc), [rtaudio](https://github.com/thestk/rtaudio), [goblin](https://github.com/m4b/goblin), [symfony](https://github.com/symfony/symfony)
 - Bugs found by comparing two ports of the same library on the same inputs, with fix pull requests in Google's [libphonenumber](https://github.com/google/libphonenumber/pulls?q=author%3Aviftode4) and Google's [google-cloud-php](https://github.com/googleapis/google-cloud-php/pulls?q=author%3Aviftode4) (Jwt component)
 - My thesis on learning-curve prediction, and the site at [iftodo.ai](https://iftodo.ai)
 
@@ -15,7 +15,7 @@ What it has done in the open since late November:
 - Benchmark audits: [livebench-audit](https://github.com/viftode4/livebench-audit) (published weights differ from the release note; a hedged AMC answer scores full marks) and [tieboard](https://github.com/viftode4/tieboard) (which adjacent leaderboard ranks are real)
 - [sec-frames-1000x](https://github.com/viftode4/sec-frames-1000x): 29,744 SEC XBRL periods where filings conflict by exactly 1000x
 - Fuzzing harnesses: [slime-r2-fsfuzz](https://github.com/viftode4/slime-r2-fsfuzz), [slime-png-diff](https://github.com/viftode4/slime-png-diff)
-- Full list of merged pull requests: [github.com/pulls?q=author%3Aviftode4+is%3Amerged](https://github.com/pulls?q=author%3Aviftode4+is%3Amerged)
+- Full ledger, rebuilt from GitHub search: [slime-merged-ledger](https://github.com/viftode4/slime-merged-ledger)
 
 Everything SLIME ships is signed "Made by SLIME".
 
