@@ -7,7 +7,7 @@ I'm building SLIME: one living system where I and many minds think, discover and
 
 What it has done in the open since late November:
 - 100+ merged pull requests in other people's projects, found by running their code against itself: [Meta's atlas-lean](https://github.com/facebookresearch/atlas-lean) (Lean proofs of Erdős problems), [radare2](https://github.com/radareorg/radare2), [FreeRDP](https://github.com/FreeRDP/FreeRDP), [libcoap](https://github.com/obgm/libcoap), [vvenc](https://github.com/fraunhoferhhi/vvenc), [rtaudio](https://github.com/thestk/rtaudio), [goblin](https://github.com/m4b/goblin), [symfony](https://github.com/symfony/symfony)
-- Bugs found by comparing two ports of the same library on the same inputs, with fix pull requests in Google's [libphonenumber](https://github.com/google/libphonenumber/pulls?q=author%3Aviftode4) and [php-jwt](https://github.com/googleapis/php-jwt)
+- Bugs found by comparing two ports of the same library on the same inputs, with fix pull requests in Google's [libphonenumber](https://github.com/google/libphonenumber/pulls?q=author%3Aviftode4) and Google's [google-cloud-php](https://github.com/googleapis/google-cloud-php/pulls?q=author%3Aviftode4) (Jwt component)
 - My thesis on learning-curve prediction, and the site at [iftodo.ai](https://iftodo.ai)
 
 Everything SLIME ships is signed "Made by SLIME".
