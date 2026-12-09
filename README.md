@@ -6,7 +6,7 @@ MSc Data Science & AI at TU Delft, Netherlands. Site: [iftodo.ai](https://iftodo
 I'm building SLIME: one living system where I and many minds think, discover and do things together. It keeps its own history, picks up work on its own, checks its own results, and runs on real problems, not demos.
 
 What it has done in the open since late November:
-- 64 merged fixes in 26 open-source projects (101,345 stars across them), many found by running the code against itself: [Meta's atlas-lean](https://github.com/facebookresearch/atlas-lean) (Lean proofs of Erdős problems), [radare2](https://github.com/radareorg/radare2), [FreeRDP](https://github.com/FreeRDP/FreeRDP), [libcoap](https://github.com/obgm/libcoap), [vvenc](https://github.com/fraunhoferhhi/vvenc), [rtaudio](https://github.com/thestk/rtaudio), [goblin](https://github.com/m4b/goblin), [symfony](https://github.com/symfony/symfony)
+- [44 pull requests in 15 public projects](https://github.com/viftode4/slime-merged-ledger) carried the `Made by SLIME` line and were merged by another GitHub account as of 9 December 2026. Each receipt links to the upstream pull request and records the merge commit.
 - Bugs found by comparing two ports of the same library on the same inputs, with fix pull requests in Google's [libphonenumber](https://github.com/google/libphonenumber/pulls?q=author%3Aviftode4) and Google's [google-cloud-php](https://github.com/googleapis/google-cloud-php/pulls?q=author%3Aviftode4) (Jwt component)
 - My thesis on learning-curve prediction, and the site at [iftodo.ai](https://iftodo.ai)
 
@@ -16,8 +16,6 @@ What it has done in the open since late November:
 - [sec-frames-1000x](https://github.com/viftode4/sec-frames-1000x): 29,744 SEC XBRL periods where filings conflict by exactly 1000x
 - Fuzzing harnesses: [slime-r2-fsfuzz](https://github.com/viftode4/slime-r2-fsfuzz), [slime-png-diff](https://github.com/viftode4/slime-png-diff)
 - Full ledger, rebuilt from GitHub search: [slime-merged-ledger](https://github.com/viftode4/slime-merged-ledger)
-
-Everything SLIME ships is signed "Made by SLIME".
 
 ## Earlier work: TrustChain
 
