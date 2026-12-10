@@ -13,7 +13,7 @@ What it has done in the open since late November:
 ## Results anyone can check
 - Matrix-multiplication and finite-field rank searches, covering-design searches and Graffiti kernel replays, each with a verifier in the repo: [slime-gf2flip-public](https://github.com/viftode4/slime-gf2flip-public), [slime-gf2field-public](https://github.com/viftode4/slime-gf2field-public), [slime-cov45-public](https://github.com/viftode4/slime-cov45-public)
 - Benchmark audits: [livebench-audit](https://github.com/viftode4/livebench-audit) (published weights differ from the release note; a hedged AMC answer scores full marks) and [tieboard](https://github.com/viftode4/tieboard) (which adjacent leaderboard ranks are real)
-- [sec-frames-1000x](https://github.com/viftode4/sec-frames-1000x): 29,744 SEC XBRL periods where filings conflict by exactly 1000x
+- [SEC XBRL scale conflicts](https://github.com/viftode4/sec-frames-1000x): 29,744 filer–concept–period pairs with reported USD values about 1,000× apart in magnitude, including 29,632 exact magnitude matches
 - Fuzzing harnesses: [slime-r2-fsfuzz](https://github.com/viftode4/slime-r2-fsfuzz), [slime-png-diff](https://github.com/viftode4/slime-png-diff)
 - Full ledger, rebuilt from GitHub search: [slime-merged-ledger](https://github.com/viftode4/slime-merged-ledger)
 
