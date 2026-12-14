@@ -10,6 +10,9 @@ What it has done in the open since late November:
 - Bugs found by comparing two ports of the same library on the same inputs, with fix pull requests in Google's [libphonenumber](https://github.com/google/libphonenumber/pulls?q=author%3Aviftode4) and Google's [google-cloud-php](https://github.com/googleapis/google-cloud-php/pulls?q=author%3Aviftode4) (Jwt component)
 - My thesis on learning-curve prediction, and the site at [iftodo.ai](https://iftodo.ai)
 
+## About the pull requests
+Pull requests from this account that end with "Made by SLIME" were written by SLIME, an automated system built on language models. Vlad runs it and answers for it. The author may not have read a given diff before it is opened. Each one is tested before it is sent, and a maintainer who prefers not to take such changes can close the PR with no objection. [The ledger](https://github.com/viftode4/slime-merged-ledger/tree/main/verified) lists which ones were merged.
+
 ## Results anyone can check
 - Matrix-multiplication and finite-field rank searches, covering-design searches and Graffiti kernel replays, each with a verifier in the repo: [slime-gf2flip-public](https://github.com/viftode4/slime-gf2flip-public), [slime-gf2field-public](https://github.com/viftode4/slime-gf2field-public), [slime-cov45-public](https://github.com/viftode4/slime-cov45-public)
 - Benchmark audits: [livebench-audit](https://github.com/viftode4/livebench-audit) (published weights differ from the release note; a hedged AMC answer scores full marks) and [tieboard](https://github.com/viftode4/tieboard) (which adjacent leaderboard ranks are real)
