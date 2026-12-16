@@ -22,17 +22,15 @@ done
 python3 - "$i" <<'PY'
 import json, glob, sys
 iid = sys.argv[1]
-reps = glob.glob(f'logs/run_evaluation/off-*/*/{iid}/report.json')
-top = glob.glob('cand*.off-*.json')  # harness also writes <model>.<run_id>.json in the cwd (--report_dir .)
-if not reps and not top:
+# per-instance reports can sit at different depths: search the whole logs tree for this instance
+reps = [p for p in glob.glob('logs/**/report.json', recursive=True) if f'/{iid}/' in p]
+for f in sorted(glob.glob('cand*.off-*.json'))[:1]:
+    print('SUMMARY', f, open(f).read()[:600].replace('\n', ' '))
+if not reps:
     print(f"OFF {iid} NO_REPORTS")
-for rp in sorted(reps) + sorted(top):
-    if rp.endswith('report.json'):
-        model = rp.split('/')[-3]
-        r = json.load(open(rp))[iid]
-    else:
-        model = rp.split('.')[0]
-        r = json.load(open(rp))[iid]
+for rp in sorted(reps):
+    model = rp.split('/')[-3]
+    r = json.load(open(rp))[iid]
     ts = r.get('tests_status', {})
     f2p = ts.get('FAIL_TO_PASS', {}).get('failure', [])
     p2p = ts.get('PASS_TO_PASS', {}).get('failure', [])
