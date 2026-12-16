@@ -31,5 +31,6 @@ for rp in sorted(reps):
     ts = r.get('tests_status', {})
     f2p = ts.get('FAIL_TO_PASS', {}).get('failure', [])
     p2p = ts.get('PASS_TO_PASS', {}).get('failure', [])
+    print('DBG', iid, model, json.dumps(ts)[:600], 'keys', list(r.keys()))
     print(f"OFF {iid} {model} resolved={r.get('resolved')} applied={r.get('patch_successfully_applied')} f2p_fail={len(f2p)} p2p_fail={len(p2p)} p2p_fail_names={'|'.join(p2p[:5])} f2p_fail_names={'|'.join(f2p[:5])}")
 PY
