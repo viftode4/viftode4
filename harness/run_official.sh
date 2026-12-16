@@ -17,7 +17,7 @@ for l in open(f'harness/preds/preds-{i}.jsonl'):
 PY
 for p in harness/split/${i}__*.jsonl; do
   c=$(basename "$p" .jsonl); c=${c#${i}__}
-  python3 -m swebench.harness.run_evaluation --dataset_name princeton-nlp/SWE-bench_Verified --predictions_path "$p" --instance_ids "$i" --run_id "off-$c" --max_workers 2 --cache_level env --timeout 1800 --report_dir . 2>&1 | tail -3
+  python3 -m swebench.harness.run_evaluation --dataset_name princeton-nlp/SWE-bench_Verified --predictions_path "$p" --instance_ids "$i" --run_id "off-$c" --max_workers 2 --cache_level env --timeout 300 --report_dir . 2>&1 | tail -3
 done
 python3 - "$i" <<'PY'
 import json, glob, sys
