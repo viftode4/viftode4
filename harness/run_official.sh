@@ -3,8 +3,8 @@
 # Runs the candidates in preds/<ISSUE>.jsonl against the SWE-bench Verified test patch (the key) and prints one line per candidate.
 set -u
 i=$1
-pip install -q swebench 2>&1 | tail -2
-python3 -m swebench.harness.run_evaluation --dataset_name princeton-nlp/SWE-bench_Verified --predictions_path harness/preds/preds-$i.jsonl --instance_ids $i --run_id off --max_workers 4 --timeout 1800 --report_dir . 2>&1 | tail -20
+pip install -q "swebench==4.0.4" 2>&1 | tail -2
+python3 -m swebench.harness.run_evaluation --dataset_name princeton-nlp/SWE-bench_Verified --predictions_path harness/preds/preds-$i.jsonl --instance_ids $i --run_id off --max_workers 4 --timeout 1800 --report_dir . --cache_level env 2>&1 | tail -20
 python3 - "$i" <<'PY'
 import json, glob, sys, os
 iid = sys.argv[1]
