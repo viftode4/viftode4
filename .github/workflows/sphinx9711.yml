@@ -13,6 +13,6 @@ jobs:
           pip install -q swebench==4.0.4 2>&1 | tail -2
           cd sphinx9711
           for f in preds/*.jsonl; do n=$(basename $f .jsonl); python3 official.py $f r-$n 2>&1 | tail -3; done
-          for d in logs/run_evaluation/r-*/*/sphinx-doc__sphinx-9711; do r=$(echo $d | cut -d/ -f3); python3 -c "import json,sys; x=json.load(open(sys.argv[1]+'/report.json'))['sphinx-doc__sphinx-9711']; ts=x.get('tests_status',{}); print('OFF9711', sys.argv[2], 'resolved=',x.get('resolved'),'applied=',x.get('patch_successfully_applied'),'f2p_fail=',ts.get('FAIL_TO_PASS',{}).get('failure',[]),'p2p_fail=',len(ts.get('PASS_TO_PASS',{}).get('failure',[])))" $d/.. $r 2>/dev/null || echo "OFF9711 $r NO_REPORT"; done
+          for d in logs/run_evaluation/r-*/*/sphinx-doc__sphinx-9711; do r=$(echo $d | cut -d/ -f3); python3 -c "import json,sys; x=json.load(open(sys.argv[1]+'/report.json'))['sphinx-doc__sphinx-9711']; ts=x.get('tests_status',{}); print('OFF9711', sys.argv[2], 'resolved=',x.get('resolved'),'applied=',x.get('patch_successfully_applied'),'f2p_fail=',ts.get('FAIL_TO_PASS',{}).get('failure',[]),'p2p_fail=',len(ts.get('PASS_TO_PASS',{}).get('failure',[])))" $d $r 2>/dev/null || echo "OFF9711 $r NO_REPORT"; done
       - uses: actions/upload-artifact@v4
         with: {name: grade, path: sphinx9711/logs, if-no-files-found: ignore}

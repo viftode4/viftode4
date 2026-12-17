@@ -11,5 +11,4 @@ preds, run_id = sys.argv[1], sys.argv[2]
 sys.argv = ["run_evaluation", "--dataset_name", "princeton-nlp/SWE-bench_Verified", "--predictions_path", preds,
             "--instance_ids", "sphinx-doc__sphinx-9711", "--run_id", run_id, "--max_workers", "1",
             "--cache_level", "env", "--timeout", "1800", "--report_dir", "."]
-from swebench.harness import run_evaluation
-run_evaluation.main() if hasattr(run_evaluation, "main") else runpy.run_module("swebench.harness.run_evaluation", run_name="__main__")
+runpy.run_module("swebench.harness.run_evaluation", run_name="__main__")
