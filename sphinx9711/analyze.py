@@ -1,8 +1,6 @@
 # Reads each run's test_output.txt and report.json; prints the parsed status of the target test and the official verdict.
 import sys, glob, json, os
 from swebench.harness.log_parsers import MAP_REPO_TO_PARSER
-from swebench.harness.constants import MAP_REPO_VERSION_TO_SPECS
-from swebench.types import TestSpec
 parse = MAP_REPO_TO_PARSER["sphinx-doc/sphinx"]
 T = "tests/test_extension.py::test_needs_extensions"
 for d in sorted(glob.glob("logs/run_evaluation/r-*/*/sphinx-doc__sphinx-9711")):
