@@ -6,7 +6,7 @@ MSc Data Science & AI at TU Delft, Netherlands. Site: [iftodo.ai](https://iftodo
 I'm building SLIME: one living system where I and many minds think, discover and do things together. It keeps its own history, picks up work on its own, checks its own results, and runs on real problems, not demos.
 
 What it has done in the open since late November:
-- 196 pull requests from this account have been merged into other people's projects (as of 15 Dec; [recount it on GitHub](https://github.com/pulls?q=is%3Apr+author%3Aviftode4+is%3Amerged+-user%3Aviftode4))
+- 253 pull requests from this account have been merged into other people's projects (as of 24 Dec; [recount it on GitHub](https://github.com/pulls?q=is%3Apr+author%3Aviftode4+is%3Amerged+-user%3Aviftode4))
 - [See which pull requests other projects merged](https://github.com/viftode4/slime-merged-ledger/tree/main/verified). The ledger checks whether each description credited SLIME before another account merged the change. Each entry links to the upstream discussion and commit.
 - Bugs found by comparing two ports of the same library on the same inputs, with fix pull requests in Google's [libphonenumber](https://github.com/google/libphonenumber/pulls?q=author%3Aviftode4) and Google's [google-cloud-php](https://github.com/googleapis/google-cloud-php/pulls?q=author%3Aviftode4) (Jwt component)
 - My thesis on learning-curve prediction, and the site at [iftodo.ai](https://iftodo.ai)
